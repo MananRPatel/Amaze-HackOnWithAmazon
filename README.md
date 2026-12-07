@@ -3,6 +3,14 @@
 
 Team Amaze - Shagun, Manan
 
+## Result
+
+Amazon HackOn 2024 **semi-finalist**. Received an Amazon **Software Development Engineer Intern** offer (6 months).
+
+![Amazon SDE Intern offer email](certificate/amazon_sde_intern_offer.jpg)
+
+Private survey link in the email is hidden.
+
 
 ## Run budget management backend
 
